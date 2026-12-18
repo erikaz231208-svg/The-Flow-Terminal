@@ -9,6 +9,7 @@ A Windows trading terminal for futures: charts, order flow, a PowerLanguage edit
 - Download `the-flow-launcher.exe` from the [latest release](../../releases/latest) and start it.
 - A beta key is required. Keys are issued by the author and last 30 days.
 - Windows 10 or 11, 64-bit.
+- See the [roadmap](ROADMAP.md) for what the beta can do and what is coming next.
 
 ## Inside the beta
 
