@@ -1,1 +1,56 @@
-# The-Flow-Terminal
+# The Flow Terminal
+
+A Windows trading terminal for futures: charts, order flow, a PowerLanguage editor and a portfolio backtesting hub, in one app.
+
+## BETA
+
+**v0.2.0 Beta** is out. It is a test build: it can still have bugs, so try it carefully before you rely on it with real money.
+
+- Download `the-flow-launcher.exe` from the [latest release](../../releases/latest) and start it.
+- A beta key is required. Keys are issued by the author and last 30 days.
+- Windows 10 or 11, 64-bit.
+
+## Inside the beta
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Liquidity heatmap</b><br>
+      <img src="docs/images/terminal-liquidity-heatmap.png" alt="Liquidity heatmap behind the bars"><br>
+      Resting order size per price level over time, painted behind the candles, with the book beside the chart (synthetic book).
+    </td>
+    <td width="50%" valign="top">
+      <b>Anchored volume profile</b><br>
+      <img src="docs/images/terminal-anchored-volume.png" alt="Anchored volume profile"><br>
+      One click anchors a volume profile at a bar; it runs to the latest bar with its point of control.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Replay the session</b><br>
+      <img src="docs/images/terminal-replay.png" alt="Bar replay"><br>
+      Pick a date and play the chart bar by bar, with play, pause, step and speed controls.
+    </td>
+    <td width="50%" valign="top">
+      <b>PowerLanguage editor</b><br>
+      <img src="docs/images/powerlanguage-editor.png" alt="PowerLanguage editor"><br>
+      Write and compile studies and strategies, with built-in samples to start from.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Portfolio Hub: performance report</b><br>
+      <img src="docs/images/hub-performance-ratios.png" alt="Portfolio Hub performance ratios"><br>
+      Net profit, drawdown, Sharpe, Sortino and other ratios for a portfolio of strategies.
+    </td>
+    <td width="50%" valign="top">
+      <b>Portfolio Hub: equity vs buy and hold</b><br>
+      <img src="docs/images/hub-equity-vs-buy-hold.png" alt="Strategy equity against buy and hold"><br>
+      The strategy's equity curve next to a buy and hold line.
+    </td>
+  </tr>
+</table>
+
+## Feedback
+
+Found a bug or have an idea? Open an issue on this repository.
