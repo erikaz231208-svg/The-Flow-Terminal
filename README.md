@@ -4,7 +4,7 @@ A Windows trading terminal for futures: charts, order flow, a PowerLanguage edit
 
 ## BETA
 
-**v0.2.0 Beta** is out. It is a test build: it can still have bugs, so try it carefully before you rely on it with real money.
+**v1.2.0 Beta 2** is out. If you use the first beta, update: it stored buy and sell the wrong way round in downloaded trades. It is a test build: it can still have bugs, so try it carefully before you rely on it with real money.
 
 - Download `the-flow-launcher.exe` from the [latest release](../../releases/latest) and start it.
 - A beta key is required. Keys are issued by the author and last 30 days.
@@ -21,9 +21,9 @@ A Windows trading terminal for futures: charts, order flow, a PowerLanguage edit
       Resting order size per price level over time, painted behind the candles, with the book beside the chart (synthetic book).
     </td>
     <td width="50%" valign="top">
-      <b>Anchored volume profile</b><br>
-      <img src="docs/images/terminal-anchored-volume.png" alt="Anchored volume profile"><br>
-      One click anchors a volume profile at a bar; it runs to the latest bar with its point of control.
+      <b>Volume profiles</b><br>
+      <img src="docs/images/terminal-volume-profiles.png" alt="Daily and weekly volume profiles"><br>
+      Daily and weekly profiles on one chart, one tick a row, with named POC, VAH, VAL and VWAP (sample data).
     </td>
   </tr>
   <tr>

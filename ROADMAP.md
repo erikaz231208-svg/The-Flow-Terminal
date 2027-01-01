@@ -1,6 +1,6 @@
 # The Flow Terminal Roadmap
 
-This page lists what the **v0.2.0 Beta** can do, what is coming next and what is not planned. There are no dates: priorities change with your feedback, so tell us what you need most by opening an issue.
+This page lists what the **v1.2.0 Beta 2** can do, what is coming next and what is not planned. There are no dates: priorities change with your feedback, so tell us what you need most by opening an issue.
 
 - **[x]** Available in the beta.
 - **[ ]** Not in the beta yet.
@@ -16,7 +16,7 @@ This page lists what the **v0.2.0 Beta** can do, what is coming next and what is
 - [x] Trend lines, channels, Fibonacci and Gann tools, pitchforks, Elliott waves, XABCD, ABCD and Head and Shoulders patterns.
 - [x] Measure tools: price range, date range, anchored VWAP, callouts and price labels. Long and Short Position tools with risk and reward.
 - [x] Drawing groups, templates and "Use as Default", an object tree, lock and hide, visibility per timeframe, images and notes.
-- [x] Anchored Volume Profile.
+- [x] Fixed Range and Anchored Volume Profile with their own settings, a small bar and edges to drag.
 
 ### Indicators
 - [x] More than 100 built-in studies that need no script: moving averages, Bollinger Bands, Keltner, Ichimoku, Supertrend, MACD, RSI, Stochastic, pivots, Zig Zag and many more.
@@ -25,6 +25,8 @@ This page lists what the **v0.2.0 Beta** can do, what is coming next and what is
 
 ### Order flow
 - [x] Deep Print, Big Trades, footprint and delta studies, naked point of control, speed of tape, spread, book thickness and balance.
+- [x] Volume profiles made of ticks: Visible Range, Daily, Weekly, Composite, Anchored to High / Low and Each Swing, several at once.
+- [x] Time and Sales with grouped prints and marked large trades; lines of the real bid and ask on the chart.
 - [x] Order flow detectors: absorption, stop run, unfinished auction and imbalance zones, with alerts. Iceberg and liquidity pull detection works on live data only.
 - [x] Liquidity heatmap from recorded Level 2 data, with a large-order highlight.
 
@@ -39,7 +41,10 @@ This page lists what the **v0.2.0 Beta** can do, what is coming next and what is
 - [x] Buy and hold comparison, commission and slippage as a percent, and built-in sample strategies (Bollinger Bands, Parabolic SAR, Supertrend, Price Channel, Pivot Reversal, gap, inside bar, outside bar and more).
 
 ### PowerLanguage
-- [x] Editor with compile errors, a dictionary and built-in samples; studies and signals run on the chart.
+- [x] Editor with errors while typing, a dictionary, History, Go To Definition, Find in Studies, Import and Export, and built-in samples; studies and signals run on the chart.
+
+### QuoteManager
+- [x] Download, back up, export, import and edit symbols.
 
 ### Workspace
 - [x] Rebindable keyboard shortcuts, toolbar and chart templates, layouts, favorites, synced charts (off by default), crash recovery and export of chart data.
