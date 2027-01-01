@@ -4,7 +4,7 @@ A Windows trading terminal for futures: charts, order flow, a PowerLanguage edit
 
 ## BETA
 
-**v1.2.0 Beta 2** is out. If you use the first beta, update: it stored buy and sell the wrong way round in downloaded trades. It is a test build: it can still have bugs, so try it carefully before you rely on it with real money.
+**v1.2.1 Beta 2** is out. If you use the first beta, update: it stored buy and sell the wrong way round in downloaded trades. It is a test build: it can still have bugs, so try it carefully before you rely on it with real money.
 
 - Download `the-flow-launcher.exe` from the [latest release](../../releases/latest) and start it.
 - A beta key is required. Keys are issued by the author and last 30 days.

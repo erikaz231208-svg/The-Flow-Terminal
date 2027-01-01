@@ -1,6 +1,6 @@
 # The Flow Terminal Roadmap
 
-This page lists what the **v1.2.0 Beta 2** can do, what is coming next and what is not planned. There are no dates: priorities change with your feedback, so tell us what you need most by opening an issue.
+This page lists what the **v1.2.1 Beta 2** can do, what is coming next and what is not planned. There are no dates: priorities change with your feedback, so tell us what you need most by opening an issue.
 
 - **[x]** Available in the beta.
 - **[ ]** Not in the beta yet.
