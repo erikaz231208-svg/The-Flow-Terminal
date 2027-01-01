@@ -1,6 +1,6 @@
 # The Flow Terminal Roadmap
 
-This page lists what the **v1.2.1 Beta 2** can do, what is coming next and what is not planned. There are no dates: priorities change with your feedback, so tell us what you need most by opening an issue.
+This page lists what the **v1.2.2 Beta 2** can do, what is coming next and what is not planned. There are no dates: priorities change with your feedback, so tell us what you need most by opening an issue.
 
 - **[x]** Available in the beta.
 - **[ ]** Not in the beta yet.
@@ -37,7 +37,7 @@ This page lists what the **v1.2.1 Beta 2** can do, what is coming next and what 
 - [x] Price, study and drawing alerts with conditions, frequency, expiry, schedule, sounds, popups and a saved log.
 
 ### Strategy tester and Portfolio Hub
-- [x] Performance report, optimization, risk lab and forward testing for portfolios of strategies.
+- [x] Performance report, optimization, risk lab and forward testing for portfolios of strategies; the report exports to Excel with its graphs.
 - [x] Buy and hold comparison, commission and slippage as a percent, and built-in sample strategies (Bollinger Bands, Parabolic SAR, Supertrend, Price Channel, Pivot Reversal, gap, inside bar, outside bar and more).
 
 ### PowerLanguage
